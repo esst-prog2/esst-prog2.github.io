@@ -54,6 +54,23 @@ h2{font-family:var(--betu-jelzes);font-size:.72rem;font-weight:600;letter-spacin
   border:1px solid var(--vonal);border-radius:2px}
 @media (max-width:30rem){.belyegek{grid-template-columns:repeat(2,1fr)}}
 
+/* demo days */
+.napok{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem 2rem}
+@media (max-width:40rem){.napok{grid-template-columns:1fr}}
+.napok section{scroll-margin-top:1rem}
+.napok h3{font-family:var(--betu-jelzes);font-size:.82rem;font-weight:600;margin:0 0 .5rem;
+  padding-top:.5rem;border-top:3px solid var(--meres)}
+.napok ol{margin:0;padding:0;list-style:none;counter-reset:s}
+.napok li{counter-increment:s;border-bottom:1px solid var(--vonal)}
+.napok li>*{display:grid;grid-template-columns:1.8rem 1fr;padding:.4rem 0;color:inherit;text-decoration:none}
+.napok li>*::before{content:counter(s);font-family:var(--betu-jelzes);font-size:.8rem;
+  color:var(--tinta-halvany);font-variant-numeric:tabular-nums;grid-row:1/3;padding-top:.15rem}
+.napok .nev{font-size:.95rem;font-weight:600;line-height:1.3}
+.napok .cim{grid-column:2;font-family:var(--betu-jelzes);font-size:.8rem;color:var(--tinta-halvany)}
+.napok a .nev{color:var(--meres)}
+.napok a:hover .nev{text-decoration:underline;text-underline-offset:3px}
+.napok a:focus-visible{outline:2px solid var(--meres);outline-offset:2px}
+
 /* schedule */
 table{width:100%;border-collapse:collapse;font-size:.92rem}
 th{font-family:var(--betu-jelzes);font-size:.66rem;font-weight:600;letter-spacing:.1em;
@@ -83,6 +100,50 @@ footer a{color:var(--tinta-halvany)}
     produces a result other people can understand — working with an AI-supported
     development process throughout.</p>
   </header>
+
+  <hr>
+
+  <h2>Demo days</h2>
+  <div class="napok">
+    <section id="day1">
+      <h3>Day 1 · Tuesday 1 December</h3>
+      <ol>
+        <li><a href="https://esst-prog2.github.io/volleyball-statistics-tracker/slides/" target="_blank" rel="noopener"><span class="nev">Enkhbold Nyamjantsan</span><span class="cim">Volleyball Statistics Tracker</span></a></li>
+        <li><a href="https://esst-prog2.github.io/MarketLens/slides/" target="_blank" rel="noopener"><span class="nev">Ráduly Kincső</span><span class="cim">MarketLens</span></a></li>
+        <li><a href="https://luisjimenezjs.github.io/market-research-platform-site/slides/" target="_blank" rel="noopener"><span class="nev">Luis Arturo Jimenez Suero</span><span class="cim">Market Research Platform</span></a></li>
+        <li><a href="https://esst-prog2.github.io/ms_match/slides/" target="_blank" rel="noopener"><span class="nev">Rozmer Inez</span><span class="cim">Ms. Match</span></a></li>
+        <li><a href="https://esst-prog2.github.io/process-swimlane-generator/slides/" target="_blank" rel="noopener"><span class="nev">Khosbayar Uguumur</span><span class="cim">Process Swimlane Generator</span></a></li>
+        <li><a href="https://esst-prog2.github.io/deriva/slides/" target="_blank" rel="noopener"><span class="nev">Maria Fernanda Salazar Leiva</span><span class="cim">deriva</span></a></li>
+        <li><a href="https://esst-prog2.github.io/Bank_Data/slides/" target="_blank" rel="noopener"><span class="nev">Nagy Márton Zsolt</span><span class="cim">Bank_Data</span></a></li>
+        <li><a href="https://esst-prog2.github.io/Sentmine/slides/" target="_blank" rel="noopener"><span class="nev">Do Quang Hieu</span><span class="cim">sentmine</span></a></li>
+        <li><a href="https://esst-prog2.github.io/stardew-auto-gifter/slides/" target="_blank" rel="noopener"><span class="nev">Tóth Tamara</span><span class="cim">Auto-Gifter</span></a></li>
+        <li><a href="https://esst-prog2.github.io/AlterEgo_Finder/slides/" target="_blank" rel="noopener"><span class="nev">Prónai Kristóf Csaba</span><span class="cim">AlterEgo Finder</span></a></li>
+        <li><a href="https://esst-prog2.github.io/Detective-game-with-AI-agents/slides/" target="_blank" rel="noopener"><span class="nev">Kelemen Hajnalka</span><span class="cim">Detective Game with AI Agents</span></a></li>
+        <li><a href="https://esst-prog2.github.io/plant_care/slides/" target="_blank" rel="noopener"><span class="nev">Bauer Lujza</span><span class="cim">plant_care</span></a></li>
+        <li><a href="https://esst-prog2.github.io/Menstrual-Cycle-Phase-Calculator-Targeted-Nutrition-Planner/slides/" target="_blank" rel="noopener"><span class="nev">Itir Bozdag</span><span class="cim">Cycle Nutrition Planner</span></a></li>
+        <li><a href="https://esst-prog2.github.io/surveyguard/slides/" target="_blank" rel="noopener"><span class="nev">Hegedűs Gergő</span><span class="cim">SurveyGuard</span></a></li>
+        <li><a href="https://esst-prog2.github.io/Financial-Planner/slides/" target="_blank" rel="noopener"><span class="nev">Karácsony Réka Zsuzsanna</span><span class="cim">Expense Overview</span></a></li>
+      </ol>
+    </section>
+    <section id="day2">
+      <h3>Day 2 · Tuesday 15 December</h3>
+      <ol>
+        <li><a href="https://esst-prog2.github.io/CAUSAL-LAB-A-Virtual-Laboratory-for-Causal-Research/slides/" target="_blank" rel="noopener"><span class="nev">Zirimwabagabo Barhame Thierry</span><span class="cim">Causal Lab</span></a></li>
+        <li><a href="https://esst-prog2.github.io/EU-Data-Skill-Demand/slides/" target="_blank" rel="noopener"><span class="nev">Arany Csenge</span><span class="cim">EU Data Career Compass</span></a></li>
+        <li><a href="https://esst-prog2.github.io/chatgpt-ads-by-industry/slides/" target="_blank" rel="noopener"><span class="nev">Takács Anita</span><span class="cim">ChatGPT Ads Industry Dashboard</span></a></li>
+        <li><a href="https://esst-prog2.github.io/Route-tariff-and-Capacity-fee-Calculator/slides/" target="_blank" rel="noopener"><span class="nev">Novák Zsolt</span><span class="cim">Route Tariff and Capacity Fee Calculator</span></a></li>
+        <li><span class="nincs"><span class="nev">Raymond Visser</span><span class="cim">Blocky</span></span></li>
+        <li><a href="https://esst-prog2.github.io/toto/slides/" target="_blank" rel="noopener"><span class="nev">Dányi Emese</span><span class="cim">Toto Estimator</span></a></li>
+        <li><a href="https://esst-prog2.github.io/RC_ATLAS_Project/slides/" target="_blank" rel="noopener"><span class="nev">Raimundo Antonio Cumba</span><span class="cim">RC Atlas</span></a></li>
+        <li><a href="https://esst-prog2.github.io/Airplane-flight-data-viz/slides/" target="_blank" rel="noopener"><span class="nev">Fenyves Szabolcs</span><span class="cim">Central European Air Traffic</span></a></li>
+        <li><a href="https://esst-prog2.github.io/budget-planner/slides/" target="_blank" rel="noopener"><span class="nev">Khurelbaatar Bilegsaikhan</span><span class="cim">Budget Planner</span></a></li>
+        <li><a href="https://esst-prog2.github.io/RepoScout/slides/" target="_blank" rel="noopener"><span class="nev">Bezdán Anna</span><span class="cim">RepoScout</span></a></li>
+        <li><a href="https://esst-prog2.github.io/fraudsense/slides/" target="_blank" rel="noopener"><span class="nev">Nafees Ahmed</span><span class="cim">fraudsense</span></a></li>
+        <li><a href="https://esst-prog2.github.io/Photo-duplicate-finder/slides/" target="_blank" rel="noopener"><span class="nev">Gyetvai Gergely</span><span class="cim">Photo Duplicate Finder</span></a></li>
+      </ol>
+    </section>
+  </div>
+  <p class="megj">Each name opens that talk's slides in a new tab.</p>
 
   <hr>
 
@@ -126,8 +187,8 @@ footer a{color:var(--tinta-halvany)}
       <tr><td>10</td><td class="datum">10 Nov</td><td><a class="dia" href="08.pdf">Your page, your video, your demo day</a> · <a class="dia" href="08.html">present</a></td></tr>
       <tr><td>11</td><td class="datum">17 Nov</td><td><a class="dia" href="09.pdf">You, the harness, the model · Your video</a> · <a class="dia" href="09.html">present</a></td></tr>
       <tr class="most-sor"><td>12</td><td class="datum">24 Nov</td><td><a class="dia" href="10.pdf">Your demo days · An example presentation · Weight space programming</a> · <a class="dia" href="10.html">present</a></td></tr>
-      <tr><td>13</td><td class="datum">1 Dec</td><td>Demo day 1</td></tr>
-      <tr><td>14</td><td class="datum">15 Dec</td><td>Demo day 2 (moved from 8 December)</td></tr>
+      <tr><td>13</td><td class="datum">1 Dec</td><td><a class="dia" href="#day1">Demo day 1</a></td></tr>
+      <tr><td>14</td><td class="datum">15 Dec</td><td><a class="dia" href="#day2">Demo day 2</a> (moved from 8 December)</td></tr>
     </tbody>
   </table>
   <p class="megj">Topics and slides are published before each session.</p>
