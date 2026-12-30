@@ -21,3 +21,13 @@ Utána az `index.html`-ben az „aktuális" kártyát és az óralista sorát ke
 
 Következő évfolyam: a mostani anyag `2026/` almappába kerül, a gyökérbe az új év
 honlapja — így az `esst-prog2.github.io` cím évről évre ugyanaz marad.
+
+## License
+
+This project is licensed under the MIT + No Capture License
+(MITNC-1.1).
+
+We support reciprocal access to AI research and development
+capabilities.
+
+See [LICENSE](LICENSE) for the full terms.
